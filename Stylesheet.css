@@ -1,0 +1,63 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    border: 1px solid black;
+    width: 600px;
+    height: 600px;
+    background-color: hsl(0, 83%, 23%);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.row1,
+.row2,
+.row3,
+.row4,
+.row5,
+.row6,
+.row7,
+.row8{
+    display: flex;
+    
+}
+
+.row{
+    width: 75px;
+    height: 75px;
+    border: 1px solid black;
+    
+}
+
+.row:nth-child(even){
+    background-color: black;
+}
+
+.row:nth-child(odd){
+    background-color: white;
+}
+.even .row:nth-child(even){
+    background-color: black;
+}
+
+.even .row:nth-child(odd){
+    background-color: white;
+}
+
+.odd .row:nth-child(even){
+    background-color: white;
+}
+
+.odd .row:nth-child(odd){
+    background-color: black;
+}
+.row img{
+    width: 60px;
+    height: 60px;
+    filter: drop-shadow(1px 1px 2px white);
+}
